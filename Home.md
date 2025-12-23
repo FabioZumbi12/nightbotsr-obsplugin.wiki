@@ -2,7 +2,7 @@
 
 This plugin integrates the Nightbot **Song Request (AutoDJ)** system directly into OBS Studio, allowing you to control music, manage the queue, and display what's playing without leaving the OBS interface.
 
-## 📷 Images
+## Images
 1. Dock:
 ![Screenshot_24](https://github.com/user-attachments/assets/e817f61a-0c7e-4c77-a74a-6e4fd51facb6)
 
@@ -14,7 +14,7 @@ This plugin integrates the Nightbot **Song Request (AutoDJ)** system directly in
 
 ---
 
-## 📥 Installation
+## Installation
 
 1. Go to the **Releases** tab of this repository.
 2. Download the appropriate installer for your operating system:
@@ -26,7 +26,7 @@ This plugin integrates the Nightbot **Song Request (AutoDJ)** system directly in
 
 ---
 
-## 🚀 Initial Configuration
+## Initial Configuration
 
 ### 1. Open the Dock
 After installing, the plugin adds a new "Dock" (Panel) to OBS.
@@ -40,7 +40,7 @@ To let the plugin control your Nightbot, you need to connect your account:
 3. A page will open in your default browser. Log in with your Nightbot account and authorize the application.
 4. After confirmation, the plugin will be connected.
 
-### ⚠️ Important Requirement (Audio)
+### Important Requirement (Audio)
 The plugin acts as a **remote control**. The audio does **not** come from within the plugin; it comes from the Nightbot AutoDJ page in your browser.
 
 1. **Keep the Nightbot AutoDJ page open** in your browser.
@@ -48,7 +48,7 @@ The plugin acts as a **remote control**. The audio does **not** come from within
 
 ---
 
-## 🎛️ Dock Features
+## Dock Features
 
 The interface is designed to be simple and direct:
 
@@ -69,7 +69,7 @@ The table shows upcoming songs.
 
 ---
 
-## 📺 Displaying "Now Playing" on Stream
+## Displaying "Now Playing" on Stream
 
 The plugin can automatically update a text source in OBS with the current song name.
 
@@ -91,7 +91,7 @@ If you prefer using a text file (for use in other programs or external widgets):
 
 ---
 
-## ⌨️ Hotkeys
+## Hotkeys
 
 You can control Nightbot even with OBS minimized or while gaming using global hotkeys.
 
@@ -104,7 +104,7 @@ You can control Nightbot even with OBS minimized or while gaming using global ho
 
 ---
 
-## ❓ Common Troubleshooting
+## Common Troubleshooting
 
 **Music is playing in the plugin (timer is running), but no sound.**
 - Check if the Nightbot AutoDJ page is open in the browser. The plugin only controls that page.
