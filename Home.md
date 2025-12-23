@@ -16,7 +16,7 @@ This plugin integrates the Nightbot **Song Request (AutoDJ)** system directly in
 
 ## Installation
 
-1. Go to the **Releases** tab of this repository.
+1. Go to the **[Releases](../../releases)** tab of this repository.
 2. Download the appropriate installer for your operating system:
    - **Windows:** `*-windows-x64-setup.exe`
    - **macOS:** `*-macos-universal.pkg`
