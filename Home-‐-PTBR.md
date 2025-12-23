@@ -2,6 +2,18 @@
 
 Este plugin integra o sistema de **Song Request (AutoDJ)** do Nightbot diretamente no OBS Studio, permitindo que você controle a música, gerencie a fila e mostre o que está tocando sem precisar sair da interface do OBS.
 
+## Images
+1. Dock:
+![Screenshot_24](https://github.com/user-attachments/assets/e817f61a-0c7e-4c77-a74a-6e4fd51facb6)
+
+1. Song Request dialog:
+![Screenshot_25](https://github.com/user-attachments/assets/bfb1028e-2c25-4425-a91e-708ddbf52b3b)
+
+1. Settings:
+![Screenshot_26](https://github.com/user-attachments/assets/5b17f765-5c76-41c2-82e2-01ce170dc785)
+
+---
+
 ## Instalação
 
 1. Vá até a aba **[Releases](../../releases)** deste repositório.
